@@ -1,0 +1,126 @@
+/* إعدادات عامة */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+ /* font-family: 'Cairo', sans-serif;*/
+  background-color: #0f0f0f;
+  color: #fff;
+  direction: rtl;
+}
+
+/* رأس الموقع */
+header {
+  background-color: #1a1a1a;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ff4757;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff4757;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ff6b81;
+}
+
+/* بانر */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #1a1a1a, #0f0f0f);
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #ff6b81;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.hero img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 71, 87, 0.3);
+}
+
+/* أقسام الأنمي */
+.anime-section {
+  padding: 50px 30px;
+}
+
+.anime-section h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #ff6b81;
+  text-align: center;
+}
+
+.anime-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.anime-card {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 220px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.anime-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 107, 129, 0.4);
+}
+
+.anime-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.anime-card h3 {
+  padding: 12px;
+  font-size: 18px;
+  background-color: #2a2a2a;
+}
+
+/* التذييل */
+footer {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #aaa;
+  border-top: 1px solid #333;
+}
